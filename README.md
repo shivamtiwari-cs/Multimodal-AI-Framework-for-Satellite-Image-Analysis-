@@ -1,6 +1,6 @@
 # Imagereasoning
 
-![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square) ![Stars](https://img.shields.io/github/stars/Devanik21/ImageReasoning?style=flat-square&color=yellow) ![Forks](https://img.shields.io/github/forks/Devanik21/ImageReasoning?style=flat-square&color=blue) ![Author](https://img.shields.io/badge/Author-Devanik21-black?style=flat-square&logo=github) ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square) 
 
 > Visual question answering and image reasoning — multimodal AI that understands images and answers natural language questions about them.
 
